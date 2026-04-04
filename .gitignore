@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Large pre-computed Annoy indexes (rebuild with the development notebook)
+embeddings/*.ann
+
+# Large datasets — download from Kaggle (see README)
+movies_metadata.csv
+
+# Pre-trained model weights (download via torchvision / torch.hub)
+models/mobilenet.pth
+models/distilbert_model_weights.pth
+
+# Movie poster images (MLP-20M dataset)
+MLP-20M/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

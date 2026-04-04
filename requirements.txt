@@ -1,0 +1,13 @@
+torch==2.0.1
+torchvision==0.15.2
+Flask==2.3.2
+Pillow==10.0.0
+pandas==2.0.3
+numpy==1.24.4
+gradio==3.39.0
+annoy==1.17.3
+transformers==4.36.1
+joblib==1.2.0
+nltk==3.8.1
+scikit-learn==1.2.2
+requests>=2.28
